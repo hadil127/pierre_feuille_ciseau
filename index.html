@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet 5 - Jeu Pierre-Feuille-Ciseaux</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Projet 5 – Jeu Pierre–Feuille–Ciseaux</h1>
+            <p class="subtitle">Programmez le jeu contre l'ordinateur</p>
+        </header>
+
+        <!-- Tableau des scores -->
+        <div class="score-board">
+            <div class="score-box player-box">
+                <h2>Joueur</h2>
+                <div class="score" id="player-score">0</div>
+            </div>
+            <div class="vs">VS</div>
+            <div class="score-box cpu-box">
+                <h2>Ordinateur</h2>
+                <div class="score" id="cpu-score">0</div>
+            </div>
+        </div>
+
+        <!-- Message d'alerte ou de fin de partie -->
+        <div id="game-status" class="game-status">Faites votre choix pour commencer !</div>
+
+        <!-- Zone de jeu principale -->
+        <div class="choices-container">
+            <button class="choice-btn" data-choice="pierre" title="Pierre">
+                <span class="emoji">✊</span>
+                <span class="label">Pierre</span>
+            </button>
+            <button class="choice-btn" data-choice="feuille" title="Feuille">
+                <span class="emoji">✋</span>
+                <span class="label">Feuille</span>
+            </button>
+            <button class="choice-btn" data-choice="ciseaux" title="Ciseaux">
+                <span class="emoji">✌️</span>
+                <span class="label">Ciseaux</span>
+            </button>
+        </div>
+
+        <!-- Confrontation visuelle -->
+        <div class="battle-arena">
+            <div class="battle-hand" id="player-hand">?</div>
+            <div class="battle-vs">VS</div>
+            <div class="battle-hand" id="cpu-hand">?</div>
+        </div>
+
+        <!-- Bouton Rejouer / Réinitialiser -->
+        <div class="controls">
+            <button id="reset-btn" class="btn-reset">Rejouer / Réinitialiser</button>
+        </div>
+
+        <!-- Bonus : Historique des manches -->
+        <div class="history-section">
+            <h3>Historique des manches</h3>
+            <ul id="history-list" class="history-list">
+                <li class="empty-history">Aucune manche jouée pour le moment.</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
